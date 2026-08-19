@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <title>AI Bodycam – Corruption Detection</title>
+</head>
+<body>
+    <h1>AI Bodycam – Corruption Detection Demo</h1>
+    <p>Upload an audio recording of a traffic stop conversation. The system will:</p>
+    <ol>
+        <li>Transcribe the audio (Hindi/English/Hinglish)</li>
+        <li>Scan for possible bribery / informal cash settlement cues</li>
+        <li>Return a verdict: NORMAL / SUSPICIOUS</li>
+    </ol>
+
+    <form action="/upload" method="post" enctype="multipart/form-data">
+        <label for="audio">Select audio file:</label>
+        <input type="file" name="audio" id="audio" accept="audio/*" required>
+        <button type="submit">Upload &amp; Analyze</button>
+    </form>
+</body>
+</html>

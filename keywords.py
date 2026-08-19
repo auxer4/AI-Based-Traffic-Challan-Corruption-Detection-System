@@ -1,0 +1,46 @@
+# Suspicious keywords / phrases that may indicate informal cash/bribe talk
+# This is a mix of English and Romanized Hindi typically used on the road.
+
+SUSPICIOUS_KEYWORDS = [
+    # English
+    "cash",
+    "no receipt",
+    "without receipt",
+    "direct payment",
+    "adjust the fine",
+    "adjust it",
+    "settle here",
+    "settle it here",
+    "don't make challan",
+    "do not make challan",
+    "leave the challan",
+    "leave the fine",
+    "in your pocket",
+    "your pocket",
+    "under the table",
+    "no record",
+    "off the record",
+
+    # Roman Hindi (common spellings)
+    "rashi nahi",
+    "rasid nahi",
+    "rasid mat banana",
+    "rasid mat banaiye",
+    "challan mat banana",
+    "challan mat banaiye",
+    "seedhe le lo",
+    "sidhe le lo",
+    "idhar hi adjust kar lo",
+    "idhar hi adjust karte hai",
+    "yahi nipta do",
+    "yahin nipta do",
+    "pocket me rakh lo",
+    "aapas me kar lo",
+    "mil baant ke",
+    "kaam ho jayega",
+    "kharcha pani",
+    "setting kar denge",
+    "chhota mota de do",
+    "thoda de do",
+    "jugaad ho jayega",
+]

@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <title>Analysis Result – AI Bodycam</title>
+</head>
+<body>
+    <h1>Analysis Result</h1>
+
+    <p><strong>Audio file:</strong> {{ audio_file }}</p>
+    <p><strong>Detected language:</strong> {{ language }}</p>
+    <p><strong>Verdict:</strong> {{ verdict }} (score={{ score }})</p>
+
+    {% if matched_keywords %}
+    <p><strong>Suspicious phrases detected:</strong> {{ matched_keywords | join(", ") }}</p>
+    {% else %}
+    <p><strong>Suspicious phrases detected:</strong> None</p>
+    {% endif %}
+
+    <h2>Explanation</h2>
+    <p>{{ explanation }}</p>
+
+    <h2>Transcript</h2>
+    <pre>{{ transcript }}</pre>
+
+    <h2>Transcript with Highlighted Phrases</h2>
+    <pre>{{ highlighted_transcript }}</pre>
+
+    <p><a href="/">← Analyze another audio</a></p>
+</body>
+</html>
